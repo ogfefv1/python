@@ -2,7 +2,6 @@
 # ORM - Object Relation Mapping - відображення даних
 #  та їх зв'язків на об'єкти та їх зв'язки
 #
-
 # Віртуальне оточення (venv) дозволяє розділяти проекти
 # з їх налаштуваннями та бібліотеками. Створюється як окрема
 # директорія з локальними виконавчими кодами (Python) та
@@ -22,7 +21,6 @@
 # слід переконатись - за видом промпта).
 
 # pip install requests
-
 import requests
 nbu_url = "https://bank.gov.ua/NBUStatService/v1/statdirectory/exchange?json"
 
@@ -39,7 +37,8 @@ class NbuRate :
     },
     '''
 
-    def __init__(self, r030:int, txt:str, rate:float, cc:str, exchangedate:str, special:str):
+    def __init__(self, nbu_rate:dict|None,
+                 r030:int, txt:str, rate:float, cc:str, exchangedate:str, special:str):
         self.r030 = r030
         self.txt = txt
         self.rate = rate
@@ -47,8 +46,11 @@ class NbuRate :
         self.exchangedate = exchangedate
         self.special = special
 
+
     def __str__(self):
         return "%s (%s): %f UAH" % (self.cc, self.txt, self.rate)
+
+
 
 
 def main() :
