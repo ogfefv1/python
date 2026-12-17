@@ -59,6 +59,8 @@ if ext in media_types :
     else:
         quit()
 
+# -- кінець роботи зі статичними файлами
+# Внутрішня маршрутизація
 sys.stdout.buffer.write(b"Content-Type: text/html; charset=utf-8\r\n\r\n")
 with open("./views/am.html", "rb") as file :
     sys.stdout.buffer.write(file.read())
