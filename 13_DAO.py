@@ -72,10 +72,10 @@ class UserDao :
 
 def main() :
     userDao = UserDao()
-    # userDao.install()
-    print(userDao.kdf('123', '456'))
-    print(userDao.kdf('123', '456'))
-    print(userDao.kdf('123', '456'))
+    userDao.install()
+    # print(userDao.kdf('123', '456'))
+    # print(userDao.kdf('123', '456'))
+    # print(userDao.kdf('123', '456'))
 
 
 if __name__ == "__main__":
