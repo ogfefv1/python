@@ -1,4 +1,3 @@
-#!C:/Users/maksi/anaconda3/python.exe
 import html
 import os
 from http.server import BaseHTTPRequestHandler, HTTPServer
