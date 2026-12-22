@@ -1,3 +1,5 @@
 class HomeController:
+    def __init__(self, request: dict):
+        self.request = request
     def index(self):
-        return {'x': 10}
+        return self.request
